@@ -32,7 +32,7 @@
 [**tractor-server**](https://github.com/phenomnomnominal/tractor-server)
  @ [![npm version](https://img.shields.io/npm/v/tractor-server.svg)](https://img.shields.io/npm/v/tractor-server.svg)
 
-> Uses [**tractor-client**](https://github.com/phenomnomnominal/tractor-client), [**tractor-error-handler**](https://github.com/phenomnomnominal/tractor-error-handler), [**tractor-file-structure**](https://github.com/phenomnomnominal/tractor-file-structure), [**tractor-js-file-transformer**](https://github.com/phenomnomnominal/tractor-js-file-transformer), [**tractor-logger**](https://github.com/phenomnomnominal/tractor-logger)
+> Uses [**tractor-client**](https://github.com/phenomnomnominal/tractor-client), [**tractor-error-handler**](https://github.com/phenomnomnominal/tractor-error-handler), [**tractor-file-structure**](https://github.com/phenomnomnominal/tractor-file-structure), [**tractor-logger**](https://github.com/phenomnomnominal/tractor-logger)
 
 ## Client: 
 
