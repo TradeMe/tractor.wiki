@@ -2,6 +2,8 @@
 
 [**tractor-config-loader**](https://github.com/phenomnomnominal/tractor-config-loader) @ [![npm version](https://img.shields.io/npm/v/tractor-config-loader.svg)](https://img.shields.io/npm/v/tractor-config-loader.svg)
 
+> Uses [**tractor-logger**](https://github.com/phenomnomnominal/tractor-logger)
+
 [**tractor-error-handler**](https://github.com/phenomnomnominal/tractor-error-handler) @ [![npm version](https://img.shields.io/npm/v/tractor-error-handler.svg)](https://img.shields.io/npm/v/tractor-error-handler.svg)
 
 > Uses [**tractor-logger**](https://github.com/phenomnomnominal/tractor-logger)
