@@ -4,6 +4,10 @@
 
 > Uses [**tractor-logger**](https://github.com/phenomnomnominal/tractor-logger)
 
+[**tractor-dependency-injection**](https://github.com/phenomnomnominal/tractor-dependency-injection) @ [![npm version](https://img.shields.io/npm/v/tractor-dependency-injection.svg)](https://img.shields.io/npm/v/tractor-dependency-injection.svg)
+
+> Uses [**tractor-error-handler**](https://github.com/phenomnomnominal/tractor-error-handler)
+
 [**tractor-error-handler**](https://github.com/phenomnomnominal/tractor-error-handler) @ [![npm version](https://img.shields.io/npm/v/tractor-error-handler.svg)](https://img.shields.io/npm/v/tractor-error-handler.svg)
 
 > Uses [**tractor-logger**](https://github.com/phenomnomnominal/tractor-logger)
